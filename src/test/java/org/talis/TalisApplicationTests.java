@@ -1,0 +1,13 @@
+package org.talis;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class TalisApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
